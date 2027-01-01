@@ -317,7 +317,7 @@ description: 松井 敏のresumeを乗せています。内容を読んで興味
 | ------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | [1PagerMaker](https://github.com/Greek-Academy/one-pager-maker)                 | TypeScript,React,Firebase                                |
 | [AzureFunctionsDiscordBot](https://github.com/binnmti/AzureFunctionsDiscordBot) | C#,Azure Functions, Azure Open AI                        |
-| [CryptoCalc](https://github.com/binnmti/CryptoCalc)                             | C#,Blazor,Azure(App Service,SQL Database)                |
+| [CryptoCalc](https://github.com/binnmti/binnmti.net/tree/main/cryptocalc)      | C#,Blazor,Azure(App Service,SQL Database)                |
 | 非公開 Web サービス                                                             | C#,ASP.NET MVC,Azure(App Service,SQL Database, Face API) |
 | [マンガ読んだ！！](https://github.com/binnmti/MangaYonda)                       | C#,Blazor,Azure(App Service,SQL Database,Azure Vision)   |
 | [VagrantWin](https://github.com/moririring/VagrantWin)                          | C#,WinForm                                               |
