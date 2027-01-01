@@ -279,7 +279,7 @@ a community that regularly holds hackathons using Visual Studio. It also held st
 | ------------------------------------------------------------------------------- | -------------------------------------------------------- | 
 | [1PagerMaker](https://github.com/Greek-Academy/one-pager-maker) | TypeScript,React,Firebase | 
 | [AzureFunctionsDiscordBot](https://github.com/binnmti/AzureFunctionsDiscordBot) | C#,Azure Functions, Azure Open AI | 
-| [CryptoCalc](https://github.com/binnmti/CryptoCalc) | C#,Blazor,Azure(App Service,SQL Database) | 
+| [CryptoCalc](https://github.com/binnmti/binnmti.net/tree/main/cryptocalc) | C#,Blazor,Azure(App Service,SQL Database) | 
 | Private Web Service | C#,ASP.NET MVC,Azure(App Service,SQL Database, Face API) | 
 | [I read the manga!! ](https://github.com/binnmti/MangaYonda) | C#,Blazor,Azure(App Service,SQL Database,Azure Vision) | 
 | [VagrantWin](https://github.com/moririring/VagrantWin) | C#,WinForm | 
